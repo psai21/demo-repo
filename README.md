@@ -1,3 +1,3 @@
-# DEmo
+# Demo
 
 some description
